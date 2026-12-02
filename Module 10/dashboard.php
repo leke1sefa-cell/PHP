@@ -38,11 +38,11 @@ $Users= $getUsers->fetchAll();
     </tr>
 
     <?php
-    foreach($getUsers as $user){
+    foreach($Users as $user){
         echo"<tr>";
-        echo "td".$user["ID"]."</td>";
-        echo "td".$user["Username"]."</td>";
-        echo "td".$user["Password"]."</td>";
+        echo "<td>".$user["id"]."</td>";
+        echo "<td>".$user["username"]."</td>";
+        echo "<td>".$user["password"]."</td>";
         echo"</tr>";
     
 
